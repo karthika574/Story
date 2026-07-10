@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mystery Story Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- HOME -->
+    <div id="home">
+        <h1>🕵️ Mystery Story Builder</h1>
+        <p>Select your story category</p>
+
+        <button onclick="startGame('crime')">Urban Crime</button>
+        <button onclick="startGame('horror')">Supernatural Horror</button>
+        <button onclick="startGame('scifi')">Sci-Fi Conspiracy</button>
+        <button onclick="startGame('psych')">Psychological Thriller</button>
+
+        <button class="secondary" onclick="viewSaved()">📚 View Saved Stories</button>
+    </div>
+
+    <!-- GAME -->
+    <div id="game" class="hidden">
+        <div id="storyBox"></div>
+        <div id="choices"></div>
+    </div>
+
+    <!-- ENDING -->
+    <div id="ending" class="hidden">
+        <h2>Your Complete Story</h2>
+        <div id="finalStoryBox">
+            <p id="finalStory"></p>
+        </div>
+        <button onclick="saveStory()">Save Story</button>
+        <button onclick="restart()">Home</button>
+    </div>
+
+    <!-- SAVED STORIES -->
+    <div id="saved" class="hidden">
+        <h2>Saved Stories</h2>
+        <div id="savedList"></div>
+        <button onclick="restart()">Back</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
